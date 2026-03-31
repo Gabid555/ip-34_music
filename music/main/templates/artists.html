@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Исполнители{%endblock title %}
+{% block content %}
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>название</th>
+                <th>фото</th>
+                <th></th>
+                <th>
+
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for a in artists %}
+                <tr>
+                    <td>{{a.id}}</td>
+                    <td>{{a.name}}</td>
+                    <td><img src="/media/{{a.image}}" alt="" class="artist_logo"></td>
+                    <td><a href="/editartist/{{a.id}}">редактировать</a></td>
+                    <td><a href="/deleteartist/{{a.id}}">удалить</a></td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <a href="/add_artist">Добавить Исполнителя</a>
+{% endblock content %}

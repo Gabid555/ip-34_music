@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %} Изменение жанра {% endblock title %}
+{% block content %}
+    <form action="/edit_artist/" method="POST">
+        {% csrf_token %}
+
+        <input type="text" name="genre" placeholder = "Выберите жанр" >
+
+    </form>
+{% content %}

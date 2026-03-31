@@ -1,0 +1,77 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#wrapper {
+	width: 780px;
+	margin-block: auto;
+	
+}
+#header {
+	width: 780px;
+	height: 80px;
+	padding: 20px;
+	border: 1px solid black;
+}
+#container {
+	display: flex;
+}
+
+
+#header {
+	display: flex;
+	justify-content: start;
+	background-color: forestgreen;
+}
+#header a {
+	margin-right: 5px;
+	padding: 10px;
+	font: 15px Arial;
+	text-decoration: none;
+
+	
+}
+
+#content {
+	width: 780px;
+	height: 700px;
+	padding: 20px;
+	border: 1px solid black;
+}
+#sidebar {
+	width: 200px;
+	margin-right: 20px;
+	padding: 20px;
+	border: 1px solid black;
+}
+#footer {
+	width: 780px;
+	height: 80px;
+	padding: 20px;
+	border: 1px solid black;
+}
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-bottom: 20px;
+}
+table th, table th {
+	border: 1px solid #ddd;
+	padding: 12px;
+	text-align: left;
+}
+table th {
+	background-color: #f2f2f2;
+	color: #333;
+}
+
+.artist_logo {
+	width: 100px;
+}
